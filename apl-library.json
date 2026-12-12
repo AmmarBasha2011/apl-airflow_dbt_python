@@ -1,0 +1,20 @@
+{
+  "name": "airflow_dbt_python",
+  "package": "airflow-dbt-python",
+  "version": "1.0.0",
+  "title": "مكتبة airflow_dbt_python للغة APL",
+  "description": "مكتبة airflow_dbt_python للغة APL. كلمات عربية للغة APL تلف حزمة airflow_dbt_python.",
+  "entry": "airflow_dbt_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "airflow-dbt-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "airflow_dbt_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-airflow_dbt_python"
+}
